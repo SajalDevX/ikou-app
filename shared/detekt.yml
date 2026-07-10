@@ -1,0 +1,62 @@
+build:
+  maxIssues: 10
+  weights:
+    complexity: 2
+    style: 1
+    comments: 1
+
+config:
+  validation: true
+  warnsAsErrors: true
+
+formatting:
+  Indentation:
+    indentSize: 4
+  MaximumLineLength:
+    maxLineLength: 120
+  WildcardImport:
+    active: false
+
+naming:
+  MatchingDeclarationName:
+    active: true
+  FunctionParameterNaming:
+    active: true
+    excludeFunctionParameterNames: "_"
+
+complexity:
+  LongMethod:
+    threshold: 40
+  ComplexMethod:
+    threshold: 15
+  LargeClass:
+    threshold: 600
+  TooManyFunctions:
+    thresholdInClass: 20
+    thresholdInInterface: 15
+
+exceptions:
+  TooGenericExceptionCaught:
+    active: true
+  ThrowingExceptionFromFinally:
+    active: true
+
+style:
+  MagicNumber:
+    active: true
+    ignoreNumbers: "-1,0,1,2,3,4,5,10,100"
+  UnusedImports:
+    active: true
+  ReturnCount:
+    max: 5
+
+comments:
+  MissingClassDocumentation:
+    active: false
+  MissingFunctionDocumentation:
+    active: false
+
+architecture:
+  ForbiddenComment:
+    active: true
+    values: ["TODO:", "FIXME:", "STUB:"]

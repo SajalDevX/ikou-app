@@ -1,28 +1,19 @@
 package com.ikou.ai
 
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.foundation.Image
-import androidx.compose.foundation.background
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.safeContentPadding
-import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
-import androidx.compose.runtime.*
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
-import org.jetbrains.compose.resources.painterResource
-
-import ikou.shared.generated.resources.Res
-import ikou.shared.generated.resources.compose_multiplatform
+import androidx.compose.runtime.Composable
+import org.koin.compose.KoinContext
+import com.ikou.ai.di.appModule
+import com.ikou.ai.di.platformModule
+import com.ikou.ai.di.repositoryModule
+import com.ikou.ai.di.useCaseModule
+import com.ikou.ai.di.viewModelModule
 
 @Composable
-@Preview
 fun App() {
-    MaterialTheme {
-
+    KoinContext {
+        MaterialTheme {
+            // NavHost will be added in Phase 2
+        }
     }
 }

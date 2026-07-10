@@ -25,6 +25,9 @@ dependencyResolutionManagement {
             }
         }
         mavenCentral()
+        maven { url = uri("https://maven.pkg.jetbrains.space/public/p/compose/dev") } // Compose Multiplatform
+        maven { url = uri("https://dl.bintray.com/kotlin/kotlin-eap") } // Kotlin EAP (sometimes needed)
+        maven { url = uri("https://repo1.maven.org/maven2") } // Explicit Maven Central mirror
     }
 }
 
